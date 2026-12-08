@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VisiCraft — Visual Accessibility &amp; Customer Experience Studio</title>
+<meta name="description" content="Contrast testing, color vision simulation, design playground and accessibility challenges.">
+<meta name="theme-color" content="#E4E8F3">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body class="nav-go">
+<div id="splash" aria-hidden="true"><div class="sl"><span class="logo"><svg class="mk" viewBox="64 76 384 384" aria-hidden="true" focusable="false"><path d="M126 208 256 410 386 208" fill="none" stroke="#1B1340" stroke-opacity=".28" stroke-width="68" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 11)"/><path d="M126 208 256 410 386 208" fill="none" stroke="#fff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/><circle cx="256" cy="156" r="58" fill="#fff"/><path d="M256 106a50 50 0 0 1 0 100z" fill="#1B1340"/></svg></span><b>VisiCraft</b><i class="sbar"></i></div></div>
+<a class="skip" href="#main">Skip to main content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+ <filter id="cvd" color-interpolation-filters="linearRGB"><feColorMatrix id="cvdm" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+</svg>
+<nav id="nav" aria-label="Primary"></nav>
+<div class="shell">
+ <header class="bar">
+  <h1 id="title" class="bar-title">VisiCraft</h1>
+  <div class="bar-tools">
+   <button id="btnCmd" class="btn ghost" type="button" aria-label="Search pages and actions, Control K"><i data-i="search"></i><span class="tx">Search</span><kbd class="kb">Ctrl K</kbd></button>
+   <button class="xp" id="xp" type="button" aria-label="Level and daily streak"><i data-i="flame"></i><b id="stk">1</b><span class="lv">Lv 1</span><span class="xpb" aria-hidden="true"><span></span></span></button>
+   <span id="net" class="pill" role="status">Online</span>
+   <button id="btn3d" class="btn ghost" aria-pressed="true" title="Toggle 3D scenes"></button>
+   <button id="btnTheme" class="btn ghost" title="Cycle theme" aria-label="Cycle theme"><i data-i="sun"></i><span class="tx">Theme</span></button>
+   <button id="btnHelp" class="btn ghost" aria-haspopup="dialog" aria-label="Help"><i data-i="help"></i><span class="tx">Help</span></button>
+   <button id="btnInstall" class="btn" hidden><i data-i="download"></i><span class="tx">Install</span></button>
+  </div>
+ </header>
+ <main id="main" tabindex="-1"></main>
+</div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<dialog id="help" aria-labelledby="helpT">
+ <h2 id="helpT">About &amp; keyboard help</h2>
+ <p>VisiCraft saves everything locally in your browser. Scores and charts come from your own activity only.</p>
+ <ul><li><kbd>Tab</kbd> / <kbd>Shift+Tab</kbd> move between controls</li><li><kbd>Esc</kbd> closes dialogs</li><li><kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>/</kbd> opens search, <kbd>1</kbd> to <kbd>7</kbd> jump to a page, <kbd>?</kbd> opens this help. On phones, swipe left or right to change page.</li><li>Color vision simulation is an approximation, not a medical test.</li></ul>
+ <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<noscript><p style="padding:2rem">VisiCraft needs JavaScript to run.</p></noscript>
+<script>
+(function(){function m(h){var d=document.getElementById('main');if(d&&!d.children.length)d.innerHTML='<div style="padding:1.2rem;border:2px solid #B3261E;border-radius:12px;max-width:42rem;margin:1rem"><h2>VisiCraft could not start</h2>'+h+'</div>'}
+if(location.protocol==='file:'){addEventListener('DOMContentLoaded',function(){m('<p>This page was opened directly from a file (file://), and browsers block JavaScript modules there.</p><p>Double-click <b>start.bat</b> (Windows) or run <b>sh start.sh</b> (Mac/Linux) inside this folder, then open <b>http://localhost:8080</b>.</p>')})}
+else setTimeout(function(){m('<p>The app scripts did not load. Make sure the <b>js</b> and <b>css</b> folders were fully extracted next to index.html, then hard refresh (Ctrl+Shift+R).</p>')},3000)})();
+</script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

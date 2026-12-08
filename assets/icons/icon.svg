@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VisiCraft">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF9933"/><stop offset=".55" stop-color="#EC4899"/><stop offset="1" stop-color="#6D3FE0"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="hd"><circle cx="256" cy="156" r="50"/></clipPath>
+</defs>
+<rect width="512" height="512" rx="116" fill="url(#bg)"/>
+<rect width="512" height="512" rx="116" fill="url(#gl)"/>
+<path d="M126 208 256 410 386 208" fill="none" stroke="#1B1340" stroke-opacity=".28" stroke-width="68" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 11)"/>
+<path d="M126 208 256 410 386 208" fill="none" stroke="#fff" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="256" cy="156" r="58" fill="#fff"/>
+<g clip-path="url(#hd)"><rect x="256" y="90" width="70" height="140" fill="#1B1340"/></g>
+</svg>
